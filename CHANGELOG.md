@@ -1,5 +1,18 @@
 # Change Log
 
+## 0.8.9
+#### New
+- New setting to control whether to fetch package dependencies. The default is `Auto` which will fetch package dependencies when opening workspace with DataFlex version >= 26.
+- Parameter info and 'hover' support for system (expression evaluator) functions.
+- Now indexing file-level and global procedures/functions, so they show up in code completion etc.
+- Now indexing `External_Function` declarations, so they show up in code completion etc.
+
+#### Fixed
+- Fixed a bug related to pasting lines with a trailing newline, causing out-of-sync syntax highlighting and other codesense problems.
+- Fixed an issue with unnecessary redundant indexing after lots of files changed on disk, e.g. after 'git pull'. It now re-indexes each modified file only once.
+- Fixed a bug in the document outline related to the order of struct members.
+- Fixed a problem with indexing function parameters split across multiple lines, resulting in missing parameters in parameter info and 'hover'.
+
 ## 0.8.8
 
 #### Fixed

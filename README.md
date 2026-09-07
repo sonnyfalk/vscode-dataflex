@@ -19,6 +19,6 @@ See [dataflex-lsp GitHub repo](https://github.com/sonnyfalk/dataflex-lsp/) for m
 ## Current limitations and known Issues
 
 - Fuzzy matching for workspace symbols not implemented yet, only strict case-sensitive prefix matching.
-- Functions defined via `External_Function` and `Register_Function` not yet listed in code completion or goto definition.
+- Functions defined via `Register_Function` not yet listed in code completion or goto definition.
 
 ## Release Notes
