@@ -12,13 +12,8 @@ See [dataflex-lsp GitHub repo](https://github.com/sonnyfalk/dataflex-lsp/) for m
 - Document symbols for navigation within the document.
 - Workspace symbols available for navigation between files across the workspace.
 
-## Requirements
-
-## Extension Settings
-
 ## Current limitations and known Issues
 
 - Fuzzy matching for workspace symbols not implemented yet, only strict case-sensitive prefix matching.
-- Functions defined via `Register_Function` not yet listed in code completion or goto definition.
 
 ## Release Notes

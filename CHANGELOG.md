@@ -1,5 +1,14 @@
 # Change Log
 
+## 0.8.10
+#### New
+- Indexer now supports multiple classes and other symbols with the same name in different files.
+- Indexer now respects `AppSrc` and `DDSrc` paths instead of indexing everything recursively in the workspace folder.
+- All package dependency information is now collected using `df-cli`, so all the appropriate dependencies are indexed correctly. 
+
+#### Fixed
+- Fixed a problem recognizing and indexing functions/procedures marked as `Desktop`.
+
 ## 0.8.9
 #### New
 - New setting to control whether to fetch package dependencies. The default is `Auto` which will fetch package dependencies when opening workspace with DataFlex version >= 26.
