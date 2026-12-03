@@ -1,11 +1,13 @@
 {
-  "name": "vscode-dataflex",
+  "name": "dataflex-lsp",
   "displayName": "DataFlex Language Server",
   "description": "DataFlex language server extension",
-  "version": "0.8.10",
+  "version": "1.0.0",
+  "publisher": "DataFlex-dev",
   "author": {
     "name": "Sonny Falk"
   },
+  "icon": "dataflex.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/sonnyfalk/dataflex-lsp"
