@@ -1,7 +1,10 @@
-# DataFlex Language Server README
-Language server for the DataFlex programming language.
+# DataFlex Language Server
+Visual Studio Code extension for the [DataFlex](https://www.dataflex.dev/) programming language.
+Provides extensive language support for DataFlex, rich syntax highlighting including semantic highlighting,
+code completion for methods, classes, variables, etc., goto definition, method signature and symbol information,
+document symbols, and complete workspace indexing.
 
-See [dataflex-lsp GitHub repo](https://github.com/sonnyfalk/dataflex-lsp/) for more details and how to install.
+![screenshot](https://github.com/sonnyfalk/vscode-dataflex/raw/main/screenshot.png)
 
 ## Features
 - Syntax highlighting with distinct colors for properties, methods, classes, constants etc.
@@ -12,8 +15,16 @@ See [dataflex-lsp GitHub repo](https://github.com/sonnyfalk/dataflex-lsp/) for m
 - Document symbols for navigation within the document.
 - Workspace symbols available for navigation between files across the workspace.
 
-## Current limitations and known Issues
+See https://github.com/sonnyfalk/dataflex-lsp/blob/main/doc/features.md for more information.
 
-- Fuzzy matching for workspace symbols not implemented yet, only strict case-sensitive prefix matching.
+## Instructions
+After installing the extension, open up the root folder of your workspace, such as `C:\DataFlex 26.0 Examples\WebOrderMobile\`.
+DataFlex Language Server automatically starts indexing your workspace, including package dependencies.
+
+If your workspace contains multiple `.sws` workspace files, you can change the active workspace from the bottom left in the Visual Studio Code window.
+
+For questions and issues, see GitHub discussions and issues at https://github.com/sonnyfalk/dataflex-lsp.
 
 ## Release Notes
+DataFlex Language Server extension provides support for editing DataFlex code and code navigation in Visual Studio Code,
+making it easy to use your favorite AI agent with DataFlex code. Compiling and debugging is not yet supported and requires DataFlex Studio.
