@@ -21,6 +21,8 @@ See https://github.com/sonnyfalk/dataflex-lsp/blob/main/doc/features.md for more
 After installing the extension, open up the root folder of your workspace, such as `C:\DataFlex 26.0 Examples\WebOrderMobile\`.
 DataFlex Language Server automatically starts indexing your workspace, including package dependencies.
 
+Note that by default the folder may be opened in `Restricted Mode`. Select `Trust This Folder` to enable DataFlex Language Server for the workspace folder.
+
 If your workspace contains multiple `.sws` workspace files, you can change the active workspace from the bottom left in the Visual Studio Code window.
 
 For questions and issues, see GitHub discussions and issues at https://github.com/sonnyfalk/dataflex-lsp.
