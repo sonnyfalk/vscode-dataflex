@@ -7,7 +7,7 @@
 - Code completion for `Use` statements with subfolders now recursively finds matching files, so typing `Use cWebView` completes to `Use WebUI\cWebView.pkg`.
 - Support for auto-correcting case of command keywords while typing, e.g. `If`, `For`.
 - New support for code completion, goto definition etc. with `Entity` related commands.
-- New support for code completion and goto definitin with `Entity` field references on `Self` and DD object references.
+- New support for code completion and goto definition with `Entity` field references on `Self` and DD object references.
 - Workspace symbol lookups now use fuzzy matching.
 
 ## 0.8.10 - 09/27/2026
