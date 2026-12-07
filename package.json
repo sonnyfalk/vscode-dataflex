@@ -31,7 +31,7 @@
           "dataflex"
         ],
         "filenamePatterns": [
-          "**/AppSrc/**/{*.vw,*.wo,*.sl,*.src,*.dg,*.bp,*.rv,*.inc}",
+          "**/AppSrc/**/{*.vw,*.wo,*.sl,*.src,*.dg,*.bp,*.rv,*.inc,*.nui,*.utl}",
           "**/DDSrc/**/{*.dd,*.sl,*.fd}"
         ],
         "extensions": [
