@@ -1,5 +1,11 @@
 # Change Log
 
+## 1.0.1 - 12/17/2026
+#### New
+- Goto definition and code completion support for view activation methods defined via `Deferred_View` and `Activate_View`.
+- Now also indexing `.nui` and `.utl` file extensions by default.
+- Support for user defined DataFlex file extension mappings, via VSCode `files.associations` setting.
+
 ## 1.0.0 - 12/03/2026
 #### New
 - New workspace file selector in the status bar allows selecting the active .sws workspace file.

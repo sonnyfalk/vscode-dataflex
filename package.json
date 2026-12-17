@@ -2,7 +2,7 @@
   "name": "dataflex-lsp",
   "displayName": "DataFlex Language Server",
   "description": "DataFlex language server extension",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "DataFlex-dev",
   "author": {
     "name": "Sonny Falk"
